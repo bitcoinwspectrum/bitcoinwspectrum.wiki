@@ -1,5 +1,5 @@
 
-## # Guide for BWS Linux GUI Wallet Install
+## Guide for BWS Linux GUI Wallet Install
 
 Just run the following script in a new terminal window in your home folder and it will do the rest for you.
 
